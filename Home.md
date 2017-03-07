@@ -1,1 +1,1 @@
-Welcome to the Progressive-Animation-Renderer wiki!
+For now, there is only one page for planning: https://github.com/gregzaal/Progressive-Animation-Renderer/wiki/Plan
