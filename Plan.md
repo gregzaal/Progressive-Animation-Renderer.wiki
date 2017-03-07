@@ -34,18 +34,20 @@ Keep UI active at all times (in separate thread), showing progress in real time 
 Settings:
 - Final samples (or infinite)
 - Samples per step
+- GPU/CPU (+number of threads)
 
 Don't allow override, always get from blend (but maybe show them for information purposes):
 - Resolution
 - Frame range
 - Output path
 - Path for all file output nodes
+- File format
 
 ## Might be nice: Simple network management...
 
 User selects a special 'Client' mode that disables the UI and listens in the background for requests from other computers to render something. Can be started from a command line flag (e.g. `progressive_renderer.exe --start-client`), maybe the user can have this run on startup.
 
-On the master PC, user enables "use network" or something, so when they hit the render button it will send a request to all PCs on the network. Have a list of clients available and allow user to enable/disable certain ones, or set the number of threads for them to render with.
+On the master PC, user enables "use network" or something, so when they hit the render button it will send a request to all PCs on the network. Have a list of clients available and allow user to enable/disable certain ones, or set the device (GPU/CPU) and number of threads for them to render with.
 
 Stopping the render on the master should stop it on the clients too.
 
